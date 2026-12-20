@@ -6,7 +6,7 @@ Công cụ hỗ trợ lưu trữ truyện tranh và album hình ảnh từ phiê
 
 ---
 
-## 📥 Tải về
+## Tải về
 Truy cập mục **[Releases](../../releases)** để tải 2 file của phiên bản mới nhất:
 1. `ComicDownloader-v1.0.0-win-x64.exe`
 2. `ComicStreamCatcher-Extension-v1.0.0.zip`
